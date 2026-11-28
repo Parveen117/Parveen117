@@ -13,6 +13,8 @@ Every result below is **preregistered before data, SHA-256 pinned, and independe
 
 ## Start here
 
+[Browse all 17 public research repositories and their exact revisions](FRAMEWORKS.md), including the quantum calculator, Pāṇini grammar and the operator catalogue.
+
 | Repository | What it certifies | Headline result |
 | --- | --- | --- |
 | [Publications](https://github.com/Parveen117/Publications) | Papers + **cross-platform quantum verdicts (AZQ1/AZQ2)** | Real 156-qubit IBM Heron QPU: auditor refused an uncorrected GHZ state (z=+40.8), certified the error-suppressed one (z=-2.8), cut corrupted circuits every time; concordance with fault localization z=+12.2 |
