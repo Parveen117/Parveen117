@@ -11,9 +11,20 @@ Founder, **Celextrix Pvt Ltd** (Delhi) · ORCID [0009-0005-6948-209X](https://or
 
 Every result below is **preregistered before data, SHA-256 pinned, and independently reproducible** — including the failed predictions, which are published with mechanisms named.
 
-## Start here
+## Catalogue
 
-[Browse all 17 public research repositories and their exact revisions](FRAMEWORKS.md), including the quantum calculator, Pāṇini grammar and the operator catalogue.
+**Mathematics**  
+[Recognition Kernel Framework](https://github.com/Parveen117/Recognition-Kernel-Framework) · [Recognition-Seam Calculus](https://github.com/Parveen117/recognition-seam-calculus) · [Publications and derivations](https://github.com/Parveen117/Publications) · [Exploratory mathematics](https://github.com/Parveen117/extra-ideas)
+
+**Quantum computation, physics and measurement**  
+[Native Relational Quantum Calculator](https://github.com/Parveen117/quantum-classical-provisional) · [Quantum–classical projection](https://github.com/Parveen117/Quantum-Classical-public) · [Thermodynamic response](https://github.com/Parveen117/Thermodynamics-Reproducibility) · [EMK materials response](https://github.com/Parveen117/EMK-material-response-public) · [Binding-energy reconstruction](https://github.com/Parveen117/Atomic-validation-public) · [Battery response](https://github.com/Parveen117/Energy) · [Biothermodynamic response](https://github.com/Parveen117/Bio-tech)
+
+**Evidence and verification**  
+[Recognition Null Kernel Engine](https://github.com/Parveen117/Artificial-intelligence) · [Authorization for AI actions](https://github.com/Parveen117/RNKE-GATE) · [Information Entropy Ledger](https://github.com/Parveen117/IEL-Information-Entropy-Ledger) · [Closure-aware event certification](https://github.com/Parveen117/ECL-pulic) · [Cryptographic recognition and ledgers](https://github.com/Parveen117/Cryptography-Recognition-Ledger-Systems) · [Finite mathematical challenges](https://github.com/Parveen117/Red-team-Challenge)
+
+The dated catalogue lists the exact revision for each repository and the development branches for Pāṇini grammar and the operator families. [Full catalogue and archived versions](FRAMEWORKS.md)
+
+## Start here
 
 | Repository | What it certifies | Headline result |
 | --- | --- | --- |
