@@ -1,39 +1,86 @@
-# Monty Dabas — Certified Research Index
+# The Recognition Kernel Framework
+
+The Recognition Kernel Framework studies what a measurement preserves when a system changes. Its starting point is an **operator**, a rule that acts on a state, and a **cut**, a choice of which differences an observer can read.
+
+Picture an arrow pointing right and a diagonal mirror that exchanges right and up. Mirror the arrow, then turn it a quarter-turn anticlockwise, and it points **left**. Turn it first, then mirror it, and it points **right**. A ruler reads the same length both times. The maths asks when order matters, how a measurement can hide the difference, and how much memory would recover it.
+
+[Mathematical foundations](#mathematical-foundations) · [Physics and open problems](#physics-and-open-problems) · [Quantum calculator](#quantum-calculator) · [IEL and research records](#iel-and-research-records) · [Applications by repository](#applications-by-repository) · [Archives](#archives-and-attribution)
+
+## Mathematical foundations
+
+**[Recognition-Kernel-Framework](https://github.com/Parveen117/Recognition-Kernel-Framework)** holds the manuscripts, definitions, theorem records and executable Operator Workbench. **[Publications](https://github.com/Parveen117/Publications)** connects those results across papers and records the assumptions behind each extension. For a continuous reading route, start with the [mathematical foundation guide](https://github.com/Parveen117/Publications/blob/main/MATHEMATICAL_FOUNDATION.md). For a worked calculation, start with the [Operator Workbench](https://github.com/Parveen117/Recognition-Kernel-Framework/tree/main/operator_foundation).
+
+| Read in this order | What the mathematics does | Source |
+| --- | --- | --- |
+| **Morphic Algebra** | Specifies which operations can be composed and what changes when their order is reversed. The zero-as-cut construction represents a distinction by an operator. | [Algebra manuscript](https://github.com/Parveen117/Recognition-Kernel-Framework/tree/main/theorum/morphic_algebra) · [Zero as cut](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/mp_gold/07_zero_as_cut_topology.md) |
+| **Morphic Calculus** | Measures change along a sequence of transformations. A derivative names the clock or scale against which change is read. | [Calculus manuscript](https://github.com/Parveen117/Recognition-Kernel-Framework/tree/main/theorum/morphic_calculus) |
+| **Morphic Geometry and Recognition** | Compares paths that end at the same visible reading. A finite-dimensional theorem gives the minimum number of extra linear measurements needed to recover a chosen feature of the path. | [Operator geometry](https://github.com/Parveen117/Recognition-Kernel-Framework/tree/main/theorum/morphic_geometry) · [Minimum-memory theorem](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/theorum/morphic_recognition/02_path_blindness_minimal_memory_repair.md) |
+| **Recognition-Seam Calculus** | Describes what to carry across a change of description. In one executable example the phase makes a full return while the memory count advances by one. | [recognition-seam-calculus](https://github.com/Parveen117/recognition-seam-calculus) |
+| **EMK algebra and geometry, and UGD numbers** | The reflection and quarter-turn obey an order-sensitive algebra. In a plane model the mirror fixes the 45° line $x=y$. A specified metric then gives lengths and curvature. UGD records phase, scale and seam history. | [EMK and UGD algebra](https://github.com/Parveen117/Publications/tree/main/papers/emk-ugd-algebra) · [EMK geometry](https://github.com/Parveen117/Publications/tree/main/papers/emk-recognition-geometry) |
+| **EMK Calculus** | Compares rates of change in different directions when the reference frame itself can turn. It accounts for the difference between taking direction A then B and taking B then A. | [Connection and curvature calculus](https://github.com/Parveen117/Publications/blob/main/papers/emk-ugd-algebra/CONNECTION_CALCULUS.md) |
+| **Information–Curvature Duality** | In a finite response model, changing how measurements are weighted shifts the discrepancy assigned to each step. The total discrepancy around a closed loop stays the same. | [Duality paper and worked examples](https://github.com/Parveen117/Publications/tree/main/papers/curvature-information-duality) |
+
+**[extra-ideas](https://github.com/Parveen117/extra-ideas)** develops exploratory routes alongside the main theorem archive. Its observer-memory examples ask how many hidden coordinates are needed to explain a measured response. The [canonical mathematics index](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/MATHEMATICS_INDEX.md) and [collected volume](https://github.com/Parveen117/Publications/tree/main/book/recognition-kernel-collected-volume) give the longer reading routes.
+
+## Physics and open problems
+
+| Question | What the public record establishes | Read the work |
+| --- | --- | --- |
+| **What does a physical measurement reveal?** | A quantum model couples an observable to a specified clock and pointer and predicts different mean readings for two prepared states. Experimental calibration remains open. | [Relational pointer measurement](https://github.com/Parveen117/Publications/tree/main/papers/native-relational-pointer-measurement) |
+| **Can a spectrum hide geometry?** | Two explicit energy functions share the same local response eigenvalues throughout a region. One response geometry is flat and the other is curved. In a related electromagnetic example, an impedance reading distinguishes cases with identical wave speeds. | [Spectral blindness](https://github.com/Parveen117/Publications/tree/main/papers/nonlinear-spectral-blindness) |
+| **How does the geometry reach thermodynamics?** | The theory relates curvature to the measured response of a system. A separate experiment checks a predicted relation between density, sound speed, heat capacity and viscosity using published data. | [Thermodynamic curvature](https://github.com/Parveen117/Publications/tree/main/papers/native-thermodynamic-curvature) · [Measured-data test](https://github.com/Parveen117/Thermodynamics-Reproducibility/blob/main/results/T01D_RESULT.md) |
+| **Where is the Millennium Prize work?** | The Riemann programme gives computer-assisted positivity bounds for a specified family with $0<L\leq 1$. The Yang–Mills programme derives spectral gaps for specified lattice models. The full Riemann hypothesis and four-dimensional continuum mass gap remain open. The Poincaré work uses an already-proved theorem as a calibration. | [Riemann certificates](https://github.com/Parveen117/Publications/tree/main/proof_lab/rh_l075) · [Yang–Mills lattice results](https://github.com/Parveen117/Publications/blob/main/papers/yang-mills-certified-benchmark/YM82_NONLINEAR_LATTICE_SPECTRAL_GAPS.md) · [Poincaré calibration](https://github.com/Parveen117/Publications/tree/main/papers/poincare-calibration) |
+| **Where is quantum gravity?** | The programme develops source and detector models and computes how selected readings change under a pulse. It records which model predictions can be calculated and which steps toward a physical theory in three space dimensions and one time dimension remain open. | [Quantum-gravity research record](https://github.com/Parveen117/Publications/blob/main/QUANTUM_GRAVITY_RESEARCH.md) |
+
+## Quantum calculator
+
+**[quantum-classical-provisional](https://github.com/Parveen117/quantum-classical-provisional)** is home to the **Native Relational Quantum Calculator**. It turns a supported circuit into probabilities for its possible readings. You specify the order of the gates and which wires to read. For supported gate families it keeps the phase arithmetic exact and can return numerical bounds at readout. You can run examples on a laptop or in a browser. [Open the Colab notebook](https://colab.research.google.com/github/Parveen117/quantum-classical-provisional/blob/master/examples/nrqc_quickstart.ipynb) · [Supported circuits and limits](https://github.com/Parveen117/quantum-classical-provisional/blob/master/native_relational_qc/README.md)
+
+| Example | Result | Evidence |
+| --- | --- | --- |
+| **Order finding** | For $N=141$, a 12-bit calculation used **40 simulated circuit wires**. All **4,096 output probabilities** matched a separately evaluated finite Fourier sum. | [Full-register software benchmark](https://github.com/Parveen117/quantum-classical-provisional/blob/master/benchmarks/comparisons/FULL_REGISTER_12_VALIDATION.md) |
+| **Grammar as a quantum search** | In a four-vowel Sanskrit model, *u + i* and *ū + i* both give *vi*. One ideal search step raises the chance of recovering either valid input from **12.5% to 78.125%**. Across six target forms all **96** candidate probabilities agreed with Qiskit to numerical precision. | [Software comparison and replay](https://github.com/Parveen117/quantum-classical-provisional/blob/e5c44472d207530c8acfb26fb21390caa097c420/docs/publication/software_replication_20261130.md) |
+| **Operator memory on physical hardware** | A separate seven-qubit circuit records which of two operations came first. Three runs passed the declared tests on **IBM Fez, Kingston and Marrakesh**, including selective erasure of a memory record. | [Quantum-Classical-public](https://github.com/Parveen117/Quantum-Classical-public) · [Benchmark protocol](https://github.com/Parveen117/Quantum-Classical-public/blob/main/docs/MULTI_LEDGER_OPERATOR_MEMORY_TEST.md) |
+
+A further [quantum verification study](https://github.com/Parveen117/Publications/tree/main/papers/quantum-certified-verdicts) used IBM Kingston hardware to test whether the same decision rule could accept an error-suppressed state and flag an uncorrected preparation. Its records include the measured observables and the decision thresholds.
+
+## IEL and research records
+
+**[IEL-Information-Entropy-Ledger](https://github.com/Parveen117/IEL-Information-Entropy-Ledger)** addresses a practical handoff. A lab sends a result file to a reviewer. Six months later, can the reviewer establish that the file on their desk contains exactly the bytes that were recorded? The public tool records a file fingerprint in an append-only history. To repeat the check, place a copy in the ledger’s `pending/` folder, record that copy with `commit-file`, and use `verify --strict-files` with the copy present.
+
+In a worked check, the ledger accepted the calculator’s original result file. Changing a single recorded count in a copy from **1003** to **1002** made strict verification identify that file by name. The **IEL-1 v3 development version** also saves the initial state explicitly, replays the entries from it and exports a verification certificate. A reviewer can check file integrity separately from the scientific interpretation of the run. [Public verification code](https://github.com/Parveen117/IEL-Information-Entropy-Ledger/blob/main/iel1_storage_v2.py) · [Calculator result used in the check](https://github.com/Parveen117/quantum-classical-provisional/blob/e5c44472d207530c8acfb26fb21390caa097c420/benchmarks/records/software_replication_20261130.json)
+
+## Applications by repository
+
+### Language and physical sciences
+
+| Repository or development branch | What is inside and what has been checked |
+| --- | --- |
+| **Recognition-Kernel-Framework — language** | The Pāṇini branch traces Sanskrit derivations to their sources. Its PG1001 written census records **56,425 finite verb positions** and **27,540 nominal positions**. The operator branch catalogues **107 families** and includes worked examples of Tamil suffix order and Hebrew readings that become distinguishable in context. [Pāṇini derivations](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/7f185fadde6901097883baab507f7cbb273774ce/research/panini_grammar/README.md) · [Operator catalogue](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/aa698d30ae059e76d7c90a5abf6a54bfc86ea23c/research/operators/README.md) |
+| **[Thermodynamics-Reproducibility](https://github.com/Parveen117/Thermodynamics-Reproducibility)** | Tests whether separately estimated response channels agree at a chosen temperature and pressure. Data from **12 distinct publications** in the NIST ThermoML archive were consistent with the predicted relation at the selected state. [Data analysis](https://github.com/Parveen117/Thermodynamics-Reproducibility/blob/main/results/T01D_RESULT.md) |
+| **[Energy](https://github.com/Parveen117/Energy)** | Tracks how much of a battery’s measured response shifts away from its reference direction as the cell ages. A preregistered trend test passed on **six CALCE cells**. The repository also records earlier predictions that failed on NASA cell data. [CALCE result](https://github.com/Parveen117/Energy/blob/main/results/E01_EXP3_CERTIFICATE.json) |
+| **[Atomic-validation-public](https://github.com/Parveen117/Atomic-validation-public)** | Reconstructs nuclear binding energy from neighbouring nuclei along proton and neutron directions. The method can abstain when the two directions disagree. On a table of **3,558 evaluated nuclei**, it returned **3,514** estimates and abstained on **44**. The test used existing nuclear data. |
+| **[EMK-material-response-public](https://github.com/Parveen117/EMK-material-response-public)** | Models whether two coupled material responses still agree when drive or strain changes. The public code screens candidate materials, tracks the evidence behind a score and exports a candidate report. The results are computational screening hypotheses. |
+| **[Bio-tech](https://github.com/Parveen117/Bio-tech)** | Tests the quality of thermal-response measurements. Synthetic examples show how mixing heating and cooling histories can break an expected relation. The first experimental-data test is specified and open. [Simulation results](https://github.com/Parveen117/Bio-tech/blob/main/results/B01_CERTIFICATE.json) |
+
+### AI, event records and communications
+
+| Repository | What is inside and what a reader can inspect |
+| --- | --- |
+| **[Artificial-intelligence](https://github.com/Parveen117/Artificial-intelligence)** | The Recognition Null Kernel Engine checks evidence for a proposed action or mathematical claim. The Challenge Engine includes examples of accepting supported claims and refusing claims that exceed their assumptions. |
+| **[RNKE-GATE](https://github.com/Parveen117/RNKE-GATE)** | Applies that idea to an AI agent about to use a tool. It evaluates the proposed action against a policy and produces a signed decision receipt that can be checked offline. |
+| **[ECL-pulic](https://github.com/Parveen117/ECL-pulic)** | Defines when an event is complete enough to enter a record. The public release candidate includes the event rules, a command-line interface and examples of accepting or withholding closure. |
+| **[Cryptography-Recognition-Ledger-Systems](https://github.com/Parveen117/Cryptography-Recognition-Ledger-Systems)** | Checks whether the contents, context and order of a sequence of records match its certificate. Includes a sample ledger and tools to verify a supplied evidence bundle. |
+| **[Red-team-Challenge](https://github.com/Parveen117/Red-team-Challenge)** | Contains finite mathematical challenges for telling paths apart. The same repository hosts the **SETU Connect** browser demo, where two endpoints establish a connection and exchange signed messages. [SETU demonstration](https://github.com/Parveen117/Red-team-Challenge/tree/main/setu_connect_v1) |
+
+The [programme index](https://github.com/Parveen117/Publications/blob/main/README.md#programme-index--find-your-lane) also identifies **ATHENA navigation** as a product research track.
+
+## Archives and attribution
+
+The dated catalogue lists **17 public research repositories** with their indexed revisions. Use the exact revision when citing a result. [Repository catalogue](https://github.com/Parveen117/Parveen117/blob/main/FRAMEWORKS.md) · [Zenodo research collection](https://doi.org/10.5281/zenodo.23671480) · [Quantum calculator v1.2.0](https://doi.org/10.5281/zenodo.24624377) · [Provenance and hashes](https://github.com/Parveen117/Parveen117/blob/main/RESEARCH_PROVENANCE.md) · [Repository governance](https://github.com/Parveen117/Parveen117/blob/main/GOVERNANCE.md)
+
+Founder, **Celextrix Pvt Ltd** (Delhi) · [Researcher ORCID](https://orcid.org/0009-0005-6948-209X) · [Thermodynamic response preprint](https://arxiv.org/abs/2603.20773)
 
 <!-- patent-status-notice:start -->
 > **Patent pending — rights reserved.** The repository owner confirms filed PCT and/or provisional patent applications in the related invention portfolio. This notice applies to subject matter supported by the applicable pending filings. Public disclosure is not intended to waive patent rights. Existing licences and permissions remain effective. See [PATENT_NOTICE.md](PATENT_NOTICE.md).
 <!-- patent-status-notice:end -->
-
-> **Research record:** [Dated snapshot, content hashes and archive links](RESEARCH_PROVENANCE.md) · [Canonical repository governance](GOVERNANCE.md). Cite the exact version used.
-
-
-Founder, **Celextrix Pvt Ltd** (Delhi) · ORCID [0009-0005-6948-209X](https://orcid.org/0009-0005-6948-209X) · [arXiv:2603.20773](https://arxiv.org/abs/2603.20773) · 3 PCT filings
-
-Every result below is **preregistered before data, SHA-256 pinned, and independently reproducible** — including the failed predictions, which are published with mechanisms named.
-
-## Catalogue
-
-**Mathematics**  
-[Recognition Kernel Framework](https://github.com/Parveen117/Recognition-Kernel-Framework) · [Recognition-Seam Calculus](https://github.com/Parveen117/recognition-seam-calculus) · [Publications and derivations](https://github.com/Parveen117/Publications) · [Exploratory mathematics](https://github.com/Parveen117/extra-ideas)
-
-**Quantum computation, physics and measurement**  
-[Native Relational Quantum Calculator](https://github.com/Parveen117/quantum-classical-provisional) · [Quantum–classical projection](https://github.com/Parveen117/Quantum-Classical-public) · [Thermodynamic response](https://github.com/Parveen117/Thermodynamics-Reproducibility) · [EMK materials response](https://github.com/Parveen117/EMK-material-response-public) · [Binding-energy reconstruction](https://github.com/Parveen117/Atomic-validation-public) · [Battery response](https://github.com/Parveen117/Energy) · [Biothermodynamic response](https://github.com/Parveen117/Bio-tech)
-
-**Evidence and verification**  
-[Recognition Null Kernel Engine](https://github.com/Parveen117/Artificial-intelligence) · [Authorization for AI actions](https://github.com/Parveen117/RNKE-GATE) · [Information Entropy Ledger](https://github.com/Parveen117/IEL-Information-Entropy-Ledger) · [Closure-aware event certification](https://github.com/Parveen117/ECL-pulic) · [Cryptographic recognition and ledgers](https://github.com/Parveen117/Cryptography-Recognition-Ledger-Systems) · [Finite mathematical challenges](https://github.com/Parveen117/Red-team-Challenge)
-
-The dated catalogue lists the exact revision for each repository and the development branches for Pāṇini grammar and the operator families. [Full catalogue and archived versions](FRAMEWORKS.md)
-
-## Start here
-
-| Repository | What it certifies | Headline result |
-| --- | --- | --- |
-| [Publications](https://github.com/Parveen117/Publications) | Papers + **cross-platform quantum verdicts (AZQ1/AZQ2)** | Real 156-qubit IBM Heron QPU: auditor refused an uncorrected GHZ state (z=+40.8), certified the error-suppressed one (z=-2.8), cut corrupted circuits every time; concordance with fault localization z=+12.2 |
-| [Quantum-Classical-public](https://github.com/Parveen117/Quantum-Classical-public) | Multi-ledger operator-memory benchmark | **CROSS_BACKEND_REPLICATION certified on three real IBM QPUs** (ibm_fez, ibm_kingston, ibm_marrakesh — 3/3 runs, all declared gates) |
-| [Energy](https://github.com/Parveen117/Energy) | Battery health falsification ladder | Preregistered aging-trend certification on six CALCE cells, combined **p = 3.1e-11**; Ed25519 independent-evaluator harness included |
-| [Thermodynamics-Reproducibility](https://github.com/Parveen117/Thermodynamics-Reproducibility) | Rank-2 response theorem on real thermodynamic data | T01 campaign — the audit discipline every sibling repo follows |
-| [Bio-tech](https://github.com/Parveen117/Bio-tech) | Calorimetry / bio response charts | B01/B02 with cut-square cell-vs-instrument localization |
-| [Artificial-intelligence](https://github.com/Parveen117/Artificial-intelligence) | AI agent trust enablement | Proof-before-action Challenge Engine |
-| [Recognition-Kernel-Framework](https://github.com/Parveen117/Recognition-Kernel-Framework) | The theorem ladder itself | 60+ certified theorems; claim boundaries stated per theorem |
-
-**Operating principle:** certification tells the truth — controls must pass, corrupted inputs must fail, thresholds never move after the fact, and every certificate can be re-run by someone who doesn't trust us.
