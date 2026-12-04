@@ -4,7 +4,21 @@ The Recognition Kernel Framework studies what a measurement preserves when a sys
 
 Picture an arrow pointing right and a diagonal mirror that exchanges right and up. Mirror the arrow, then turn it a quarter-turn anticlockwise, and it points **left**. Turn it first, then mirror it, and it points **right**. A ruler reads the same length both times. The maths asks when order matters, how a measurement can hide the difference, and how much memory would recover it.
 
-[Mathematical foundations](#mathematical-foundations) · [Physics and open problems](#physics-and-open-problems) · [Quantum calculator](#quantum-calculator) · [IEL and research records](#iel-and-research-records) · [Applications by repository](#applications-by-repository) · [Archives](#archives-and-attribution)
+[One framework](#one-framework-across-the-research-repositories) · [Mathematical foundations](#mathematical-foundations) · [Physics and open problems](#physics-and-open-problems) · [Quantum calculator](#quantum-calculator) · [IEL and research records](#iel-and-research-records) · [Applications by repository](#applications-by-repository) · [Archives](#archives-and-attribution)
+
+## One framework across the research repositories
+
+**Zero is a cut operator.** A cut makes a distinction available to an observer. The recognition question is what that distinction preserves, what it hides, and which memory or further measurement can recover it. **EMK geometry** develops order-sensitive transformations and their geometric readings. These are the two starting points from which this research programme develops its mathematical extensions, physical models and domain applications. [Zero-as-cut construction](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/mp_gold/07_zero_as_cut_topology.md) · [EMK recognition geometry](https://github.com/Parveen117/Publications/tree/main/papers/emk-recognition-geometry)
+
+Read the repositories as **one connected research programme**. The shared route runs through Morphic Algebra and Calculus, recognition-seam calculus, EMK and UGD, and information–curvature duality. It then enters quantum computation and photonics, Pāṇini grammar, thermodynamics and materials, information ledgers, cryptography, AI verification, and the RH, Yang–Mills and quantum-gravity research programmes. Each repository states its own hypotheses, proof status, finite checks, hardware evidence and open questions. [Framework source](https://github.com/Parveen117/Recognition-Kernel-Framework) · [Research papers](https://github.com/Parveen117/Publications) · [All accessible repositories](https://github.com/Parveen117?tab=repositories)
+
+### Explore with a GitHub-connected AI assistant
+
+Connect a research assistant to the accessible GitHub repositories under `Parveen117`, or clone the repositories it needs. Give it access to **[Recognition-Kernel-Framework](https://github.com/Parveen117/Recognition-Kernel-Framework)** and **[Publications](https://github.com/Parveen117/Publications)** first. Then include the application repository relevant to the question. A private repository requires its owner's authorization. An assistant can navigate the large corpus, trace a claim back to its assumptions, compare implementations, and suggest the next test. Ask it to cite exact files and commits. For specialist or unresolved questions, request the open obligation and the evidence needed to decide it.
+
+> **Suggested prompt:** “Read Parveen117/Recognition-Kernel-Framework and Parveen117/Publications, then search the relevant accessible Parveen117 repositories. Explain how the zero-as-cut operator and EMK geometry lead to [my topic]. Cite exact repository paths and commit IDs for each claim. Distinguish proved derivations, executable finite checks, measured hardware results, proposals and open questions. If the sources do not answer a part, identify the missing derivation or experiment.”
+
+The [dated repository catalogue](FRAMEWORKS.md) provides a curated reading route. The [live repository list](https://github.com/Parveen117?tab=repositories) shows additional accessible projects and newer revisions.
 
 ## Mathematical foundations
 
