@@ -89,6 +89,20 @@ In a worked check, the ledger accepted the calculator’s original result file. 
 
 The [programme index](https://github.com/Parveen117/Publications/blob/main/README.md#programme-index--find-your-lane) also identifies **ATHENA navigation** as a product research track.
 
+## Public research records and priority
+
+These links identify dated public records and the version to inspect. A posting or registration establishes when material was deposited; it does not by itself validate a scientific claim.
+
+| Platform | Public record |
+| --- | --- |
+| **ORCID** | [Researcher identity and linked works](https://orcid.org/0009-0005-6948-209X) |
+| **arXiv** | [Thermodynamic response preprint (arXiv:2603.20773)](https://arxiv.org/abs/2603.20773) |
+| **Zenodo** | [Dated research collection and source manifest](https://doi.org/10.5281/zenodo.23671480) · [Native Relational Quantum Calculator v1.2.0](https://doi.org/10.5281/zenodo.24624377) |
+| **OSF** | [Prospective IBM parity-decoder hardware replication registration](https://doi.org/10.17605/OSF.IO/QMZ6V) |
+| **Research Square** | [Graphene thermodynamic-coupling preprint, rs-8954542](https://www.researchsquare.com/article/rs-8954542/v1) |
+
+For a particular result, use the exact repository commit, archive timestamp and stated evidence scope. The [repository catalogue](FRAMEWORKS.md) and [provenance records](RESEARCH_PROVENANCE.md) connect the deposits to source revisions.
+
 ## Archives and attribution
 
 The dated catalogue lists **17 public research repositories** with their indexed revisions. Use the exact revision when citing a result. [Repository catalogue](https://github.com/Parveen117/Parveen117/blob/main/FRAMEWORKS.md) · [Zenodo research collection](https://doi.org/10.5281/zenodo.23671480) · [Quantum calculator v1.2.0](https://doi.org/10.5281/zenodo.24624377) · [Provenance and hashes](https://github.com/Parveen117/Parveen117/blob/main/RESEARCH_PROVENANCE.md) · [Repository governance](https://github.com/Parveen117/Parveen117/blob/main/GOVERNANCE.md)
