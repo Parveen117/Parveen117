@@ -8,6 +8,12 @@ A reading can be exact and still hide the one distinction that decides what happ
 [Recognition Kernel results](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/README_RESULTS.md) · [Repository map](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/PUBLIC_REPOSITORY_MAP.md) · [AI reading guide](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/AI_RESEARCH_GUIDE.md)
 <!-- research-ecosystem:end -->
 
+> **[SETU Mobile v2 · Android and iOS source](https://github.com/Parveen117/Publications/tree/main/setu/mobile) · 14 December 2026**
+>
+> Try QR pairing without a phone number. Change a delivery counter while keeping the encrypted text fixed and see why the recipient withholds the message. The public preview includes hybrid post-quantum pairing, EMK checks, local RNKE receipts and offline document signatures.
+>
+> [Clone and run 49 tests](https://github.com/Parveen117/Publications/tree/main/setu/mobile#clone-only-setu-and-run-the-tests) · [Download the one-file experiment](https://github.com/Parveen117/Publications/raw/refs/heads/main/setu/mobile/index.html)
+
 The Recognition Kernel Framework studies what a measurement preserves when a system changes. Its starting point is an **operator**, a rule that acts on a state, and a **cut**, a choice of which differences an observer can read.
 
 Picture an arrow pointing right and a diagonal mirror that exchanges right and up. Mirror the arrow, then turn it a quarter-turn anticlockwise, and it points **left**. Turn it first, then mirror it, and it points **right**. A ruler reads the same length both times. The maths asks when order matters, how a measurement can hide the difference, and how much memory would recover it.
@@ -93,7 +99,7 @@ In a worked check, the ledger accepted the calculator’s original result file. 
 | **[RNKE-GATE](https://github.com/Parveen117/RNKE-GATE)** | Applies that idea to an AI agent about to use a tool. It evaluates the proposed action against a policy and produces a signed decision receipt that can be checked offline. |
 | **[ECL-pulic](https://github.com/Parveen117/ECL-pulic)** | Defines when an event is complete enough to enter a record. The public release candidate includes the event rules, a command-line interface and examples of accepting or withholding closure. |
 | **[Cryptography-Recognition-Ledger-Systems](https://github.com/Parveen117/Cryptography-Recognition-Ledger-Systems)** | Checks whether the contents, context and order of a sequence of records match its certificate. Includes a sample ledger and tools to verify a supplied evidence bundle. |
-| **[Red-team-Challenge](https://github.com/Parveen117/Red-team-Challenge)** | Contains finite mathematical challenges for telling paths apart. The same repository hosts the **SETU Connect** browser demo, where two endpoints establish a connection and exchange signed messages. [SETU demonstration](https://github.com/Parveen117/Red-team-Challenge/tree/main/setu_connect_v1) |
+| **[Red-team-Challenge](https://github.com/Parveen117/Red-team-Challenge)** | Contains finite mathematical challenges for telling paths apart. The same repository hosts the earlier **SETU Connect v1** browser demo, where two endpoints establish a connection and exchange signed messages. [v1 demonstration](https://github.com/Parveen117/Red-team-Challenge/tree/main/setu_connect_v1) |
 
 The [programme index](https://github.com/Parveen117/Publications/blob/main/README.md#programme-index--find-your-lane) also identifies **ATHENA navigation** as a product research track.
 
