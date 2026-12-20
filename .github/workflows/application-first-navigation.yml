@@ -1,0 +1,47 @@
+name: Application-first profile checks
+
+on:
+  pull_request:
+    paths:
+      - README.md
+      - GLOBAL_APPLICATIONS.md
+      - global_applications.py
+      - .github/workflows/application-first-navigation.yml
+  push:
+    branches:
+      - main
+      - 'docs/application-first-latest-research-*'
+    paths:
+      - README.md
+      - GLOBAL_APPLICATIONS.md
+      - global_applications.py
+      - .github/workflows/application-first-navigation.yml
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Replay application examples
+        run: python -IB global_applications.py
+      - name: Check clone-reader navigation
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          text = Path('README.md').read_text(encoding='utf-8')
+          start = text.index('<!-- latest-research-navigation:start -->')
+          end = text.index('<!-- latest-research-navigation:end -->')
+          assert start < 250 and end > start
+          section = text[start:end]
+          for marker in ('Publications/blob/main/README.md', 'PUBLIC_REPOSITORY_MAP.md', 'git pull --ff-only', 'git rev-parse HEAD'):
+              assert marker in section, marker
+          assert '30 applications across 15 global challenges' in text
+          assert Path('GLOBAL_APPLICATIONS.md').is_file()
+          PY
