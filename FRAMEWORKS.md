@@ -4,6 +4,8 @@ This catalogue links the 17 public research repositories under [Parveen117](http
 
 ## Mathematical foundations
 
+**Foundational mathematics — [EMK Topology (Cut Topology)](https://github.com/Parveen117/Publications/blob/main/EMK_CUT_TOPOLOGY.md).** The programme begins with a typed cut (a distinction), not an assumed metric space or a primitive geometric point. Its topology asks what remains invariant under admissible cuts, how seams and sheet rotation retain distinctions, and when visible closure fails to imply full-state closure. Read it alongside Morphic Algebra and Calculus, EMK geometry, UGD and recognition-seam calculus. The linked sources include exact cut/join, seam-cohomology, winding and index results with their declared hypotheses; universal derivation of mathematics or physics is a research direction, not a certified theorem.
+
 | Project | What it contains | Git revision |
 | --- | --- | --- |
 | [Recognition Kernel Framework](https://github.com/Parveen117/Recognition-Kernel-Framework) | Mathematical definitions and software for composing observations. The framework records which distinctions an observation keeps and what can be recovered from memory. | [ada439f6ba](https://github.com/Parveen117/Recognition-Kernel-Framework/tree/ada439f6ba3109d798b41c216fe7cedc79e60afb) |
