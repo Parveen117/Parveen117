@@ -1,5 +1,7 @@
 # The Recognition Kernel Framework
 
+**One framework, many representations.** Across 48 repositories, the Recognition Kernel Framework explores mathematics, physics, computation and intelligence as representations of the same relations.
+
 <!-- latest-research-navigation:start -->
 
 **Start here — [Relational Science: science you can execute and challenge](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/RELATIONAL_SCIENCE.md).** The programme connects mathematical statements, executable verification, model discrimination and physical observations through retained relations. Evidence travels with the claim: declared assumptions, a runnable verifier, a replayable record and a condition that can reject it. [Try the IEL demonstration](https://github.com/Parveen117/IEL-Information-Entropy-Ledger/blob/main/relational_science_demo.py): two different histories produce the same final state, but their transition commitments differ and an unrehashed edit fails verification. Read the [applications and comparative results](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/LATEST_VERIFIED_RESULTS.md) to understand how this architecture is tested across mathematics, AI, language, quantum simulation, thermodynamics and real-data analysis. Each evidence class has its own scope; a replay is not automatic validation of a physical law.
@@ -78,6 +80,17 @@ Picture an arrow pointing right and a diagonal mirror that exchanges right and u
 [One framework](#one-framework-across-the-research-repositories) · [Mathematical foundations](#mathematical-foundations) · [Physics and open problems](#physics-and-open-problems) · [Quantum calculator](#quantum-calculator) · [IEL and research records](#iel-and-research-records) · [Applications by repository](#applications-by-repository) · [Archives](#archives-and-attribution)
 
 ## One framework across the research repositories
+
+**What can a final reading hide?** Two shipments can arrive at the same temperature even if one warmed up in transit. The same question takes a different form in each field.
+
+| Field | How the question appears |
+|---|---|
+| Mathematics | Does a property have the same value for every history compatible with the reading? |
+| Physics | Which additional temperature measurements could distinguish the histories? |
+| Computation | Which parts of the history does the [IEL record](https://github.com/Parveen117/IEL-Information-Entropy-Ledger) preserve? |
+| AI | Does the evidence support the claim that the shipment stayed cold throughout the trip? |
+
+A recorded excursion can disprove that claim. Gaps between samples can leave it unresolved. The shared structure is a research thesis. Each proposed special case needs its own derivation or test.
 
 **Zero is a cut operator.** A cut makes a distinction available to an observer. The recognition question is what that distinction preserves, what it hides, and which memory or further measurement can recover it. **[EMK Topology (Cut Topology)](https://github.com/Parveen117/Publications/blob/main/EMK_CUT_TOPOLOGY.md)** studies how cuts, seams and retained history determine which distinctions survive and which loops genuinely close. **EMK geometry** develops order-sensitive transformations and their geometric readings. Together these form the cut-first foundation of the programme's mathematical extensions, physical models and domain applications. [Zero-as-cut construction](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/mp_gold/07_zero_as_cut_topology.md) · [EMK recognition geometry](https://github.com/Parveen117/Publications/tree/main/papers/emk-recognition-geometry)
 
